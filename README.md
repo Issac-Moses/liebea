@@ -1,6 +1,12 @@
-#  Liebee - AI Cʜᴀʀᴇᴄᴛᴇʀ Rᴇʟᴇᴀsᴇᴅ!! 
+<p align="center">
+  <img src="assets/logo.ico" alt="Liebee" width="110">
+</p>
 
-A voice-activated AI girlfriend assistant with animated GIF overlay, powered by liebea AI Model, Whisper.cpp, and Porcupine wake word detection.(Liebea Model is Trained for Emotional Reply and Conversation. Soon 
+# Liebee — AI Character Assistant
+
+A voice-activated AI companion with an animated overlay, running locally end to end:
+Porcupine hears the wake word, Whisper.cpp transcribes, Gemini replies, Edge-TTS speaks.
+Conversation context carries across the last 5 exchanges.
 
 ##  Features
 
@@ -12,17 +18,21 @@ A voice-activated AI girlfriend assistant with animated GIF overlay, powered by 
 - **System Tray**: Runs minimized in background with easy quit option
 - **Memory**: Maintains conversation context (last 5 exchanges)
 
-##  Output Viedo (click to play full viedo.)
+## Demo
 
-[](output/Liebea.mp4)
-
-  <p align="center">
-    <video width="500" controls>
-      <source src="output/Liebea.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-  </p>
 <p align="center">
+  <a href="https://youtu.be/QPyp24JLDBM" target="_blank">
+    <img src="https://img.youtube.com/vi/QPyp24JLDBM/maxresdefault.jpg"
+         alt="Liebee AI Demo Video" width="600">
+  </a>
+</p>
+
+<p align="center"><sub>Click the thumbnail to watch the full demo on YouTube.</sub></p>
+
+> The recording used to ship in-repo at `output/Liebea.mp4` (20 MB). It has been
+> removed from the tree to keep clones small and fast — the YouTube link above is the
+> canonical demo. Earlier commits still contain the file.
+
   <a href="https://youtu.be/QPyp24JLDBM" target="_blank">
     <img src="https://img.youtube.com/vi/QPyp24JLDBM/maxresdefault.jpg" 
          alt="Liebee AI Demo Video" width="600">

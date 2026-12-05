@@ -26,3 +26,5 @@ dist/
 .vscode/
 .DS_Store
 Thumbs.db
+# Large demo recording (use the YouTube link in README instead)
+output/*.mp4
